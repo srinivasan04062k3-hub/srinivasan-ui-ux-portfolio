@@ -10,3 +10,9 @@
 - [x] Add an accessible certificate preview modal using the official image.
 - [x] Add responsive zoom, close, and open-original controls.
 - [x] Verify the preview and actions in the running portfolio.
+
+## Case-study cover refresh
+
+- [ ] Create five distinct, coordinated, project-specific 16:9 cover visuals.
+- [ ] Replace only the five project cover images and standardize their display frames.
+- [ ] Verify image rendering and cover crops on desktop and mobile.
