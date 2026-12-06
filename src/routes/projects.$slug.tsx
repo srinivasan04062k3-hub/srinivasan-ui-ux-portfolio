@@ -101,12 +101,12 @@ function CaseStudy() {
           </div>
 
           <div className="relative mx-auto max-w-[100rem] px-6">
-            <motion.div style={{ y: heroY }} className="overflow-hidden">
+            <motion.div style={{ y: heroY }} className="aspect-video w-full overflow-hidden rounded-lg">
               <motion.img
                 style={{ scale: heroScale }}
                 src={p.image}
                 alt={p.title}
-                className="w-full object-cover"
+                className="size-full object-cover object-center"
               />
             </motion.div>
           </div>

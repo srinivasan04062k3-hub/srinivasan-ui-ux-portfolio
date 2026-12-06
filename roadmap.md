@@ -13,6 +13,6 @@
 
 ## Case-study cover refresh
 
-- [ ] Create five distinct, coordinated, project-specific 16:9 cover visuals.
-- [ ] Replace only the five project cover images and standardize their display frames.
-- [ ] Verify image rendering and cover crops on desktop and mobile.
+- [x] Create five distinct, coordinated, project-specific 16:9 cover visuals.
+- [x] Replace only the five project cover images and standardize their display frames.
+- [x] Verify image rendering and cover crops on desktop and mobile.

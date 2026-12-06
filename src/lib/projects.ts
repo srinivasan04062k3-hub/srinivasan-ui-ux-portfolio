@@ -1,10 +1,10 @@
 import profile from "@/assets/profile.asset.json";
-import spatial from "@/assets/project-spatial-cover.asset.json";
-import rapido from "@/assets/project-rapido-cover.asset.json";
-import savesmart from "@/assets/project-savesmart-cover.asset.json";
-import meetmind from "@/assets/project-meetmind-cover.asset.json";
+import spatialCover from "@/assets/project-spatial-cover-refresh.asset.json";
+import rapidoCover from "@/assets/project-rapido-cover-refresh.asset.json";
+import savesmartCover from "@/assets/project-savesmart-cover-refresh.asset.json";
+import meetmindCover from "@/assets/project-meetmind-cover-refresh.asset.json";
+import tractoCover from "@/assets/project-tracto-cover-refresh.asset.json";
 
-import tractoCover from "@/assets/screens/tracto-cover.jpg";
 import spatial1 from "@/assets/screens/spatial-1-scan.jpg";
 import spatial2 from "@/assets/screens/spatial-2-specs.jpg";
 import spatial3 from "@/assets/screens/spatial-3-replace.jpg";
@@ -21,11 +21,6 @@ import meet3 from "@/assets/screens/meetmind-3-summary.jpg";
 
 export const assets = {
   profile: profile.url,
-  spatial: spatial.url,
-  rapido: rapido.url,
-  savesmart: savesmart.url,
-  meetmind: meetmind.url,
-  tracto: tractoCover,
 };
 
 export type ProjectLinks = { caseStudy?: string; prototype?: string };
@@ -80,7 +75,7 @@ export const projects: Project[] = [
     role: ROLE,
     duration: "Self-initiated",
     tools: ["Figma", "FigJam", "Notion"],
-    image: rapido.url,
+    image: rapidoCover.url,
     color: "#FF3B30",
     highlights: ["Emergency SOS", "Ambulance Booking", "Hospital Information", "Emergency Navigation"],
     links: {
@@ -204,7 +199,7 @@ export const projects: Project[] = [
     role: ROLE,
     duration: "Self-initiated",
     tools: ["Figma", "FigJam", "Notion"],
-    image: savesmart.url,
+    image: savesmartCover.url,
     color: "#F9C935",
     highlights: ["Savings Goals", "Progress Tracking", "Simple Financial Experience", "Mobile-First UX"],
     links: {
@@ -328,7 +323,7 @@ export const projects: Project[] = [
     role: ROLE,
     duration: "Self-initiated",
     tools: ["Figma", "Spline", "FigJam"],
-    image: spatial.url,
+    image: spatialCover.url,
     color: "#4F46E5",
     highlights: ["Room Scanning", "Digital Twin", "Furniture Placement", "AR Visualization", "VR Experience"],
     links: {
@@ -460,7 +455,7 @@ export const projects: Project[] = [
     role: ROLE,
     duration: "Self-initiated",
     tools: ["Figma", "FigJam", "ChatGPT"],
-    image: meetmind.url,
+    image: meetmindCover.url,
     color: "#10B981",
     highlights: ["AI Summary", "Meeting Insights", "Action Items", "Information Organization"],
     links: {
@@ -582,7 +577,7 @@ export const projects: Project[] = [
     role: ROLE,
     duration: "Self-initiated",
     tools: ["Figma", "FigJam", "Notion"],
-    image: tractoCover,
+    image: tractoCover.url,
     color: "#0EA5A0",
     highlights: ["Health Tracking", "Appointments", "Healthcare Information", "Simple Navigation"],
     overview:
