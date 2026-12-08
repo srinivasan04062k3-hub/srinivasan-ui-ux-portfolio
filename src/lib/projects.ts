@@ -1,6 +1,6 @@
 import profile from "@/assets/profile.asset.json";
 import spatialCover from "@/assets/project-spatial-cover-refresh.asset.json";
-import rapidoCover from "@/assets/project-rapido-cover-refresh.asset.json";
+import rapidoCover from "@/assets/project-rapido-cover-final.asset.json";
 import savesmartCover from "@/assets/project-savesmart-cover-refresh.asset.json";
 import meetmindCover from "@/assets/project-meetmind-cover-refresh.asset.json";
 import tractoCover from "@/assets/project-tracto-cover-refresh.asset.json";
